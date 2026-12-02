@@ -1,2 +1,6 @@
 https://raw.githubusercontent.com/dongchengjie/airport/1a7e07924a34e2dc4adcee4b82792adc611c77b6/subs/shaoyouvip.yaml
 https://raw.githubusercontent.com/Surfboardv2ray/Proxy-sorter/refs/heads/main/custom/udp.txt
+https://raw.githubusercontent.com/Surfboardv2ray/Proxy-sorter/refs/heads/main/custom/udp.txt
+https://raw.githubusercontent.com/morpheusadam/v2ray-config/refs/heads/main/subs/bundles/hysteria2.txt
+https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/refs/heads/main/protocols/hysteria2.txt
+https://raw.githubusercontent.com/morpheusadam/v2ray-config/refs/heads/main/subs/bundles/wireguard.txt
